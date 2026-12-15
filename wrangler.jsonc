@@ -1,0 +1,11 @@
+{
+  // Static site served by Cloudflare Workers static assets.
+  "name": "epanipuricart",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    // /about-us serves about-us.html; /franchise/ serves franchise/index.html
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}
