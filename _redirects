@@ -2,6 +2,3 @@
 /index.php    /              301
 /aboutus      /about-us      301
 /tnc          /terms-conditions 301
-/admin        /              302
-/admin/*      /              302
-/backend/*    /              302
