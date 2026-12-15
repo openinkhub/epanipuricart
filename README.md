@@ -11,14 +11,9 @@ It was exported from the live PHP (CodeIgniter 4) site on 2026-12-15.
 
 ## Editing content
 
-Edit the HTML here, commit, push, then deploy.
+Edit the HTML here, commit and push to `main`. Cloudflare builds and deploys it automatically (about 6–7 minutes). `/build.txt` shows which build is live.
 
 ## Deploy
 
-From this folder:
-
-```
-npx wrangler deploy
-```
-
-This updates the `epanipuricart` Worker, which serves `epanipuricart.com` and `www.epanipuricart.com`.
+Cloudflare Workers Builds is connected to this repo (branch `main`, deploy command `npx wrangler deploy`).
+It updates the `epanipuricart` Worker, which serves `epanipuricart.com` and `www.epanipuricart.com`.
