@@ -1,2 +1,3 @@
 source: github.com/openinkhub/epanipuricart
 built-by: cloudflare-git-build
+test: 2
